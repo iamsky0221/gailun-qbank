@@ -1,0 +1,18 @@
+{
+  "name": "概论期末背题助手",
+  "short_name": "概论题库",
+  "description": "2026年秋季学期《习近平新时代中国特色社会主义思想概论》期末复习题库",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F7F5F0",
+  "theme_color": "#C83232",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%23C83232'/%3E%3Ctext x='96' y='124' font-size='96' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'%3E题%3C/text%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
